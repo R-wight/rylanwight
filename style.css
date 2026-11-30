@@ -105,17 +105,30 @@ nav a {
 }
 
 .project-card {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 16px;
     overflow: hidden;
-    margin-bottom: 50px;
+
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
 }
 
 .project-card img {
     width: 100%;
-    display: block;
+    height: 250px;
+    object-fit: cover;
 }
 
 .project-content {
-    padding: 30px;
+    padding: 1.5rem;
+}
+
+.project-summary {
+    color: #94a3b8;
+    margin: 1rem 0;
+    min-height: 80px;
 }
 
 .project-link,
@@ -141,11 +154,19 @@ nav a {
 
 .project-description {
     display: none;
-    margin-top: 25px;
+    margin-top: 1rem;
+    border-top: 1px solid #1e293b;
+    padding-top: 1rem;
 }
 
 .project-description.open {
     display: block;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 2rem;
 }
 
 footer {
