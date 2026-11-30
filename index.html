@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rylan Wight Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+    <div class="logo">RW</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <h1>Rylan Wight</h1>
+
+    <h2>Computer Systems Technology Student</h2>
+
+    <div class="tech-stack">
+        Java • C# • JavaScript • TypeScript • SQL • React • React Native • PostgreSQL
+    </div>
+
+    <div class="hero-buttons">
+        <a href="RylanWight_Resume.pdf" target="_blank" class="btn">
+            Resume
+        </a>
+
+        <a href="https://github.com/R-wight" target="_blank" class="btn">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/rylan-wight-178666422/" target="_blank" class="btn">
+            LinkedIn
+        </a>
+    </div>
+</header>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+
+    <div class="card">
+        <p>
+            I am a student at Saskatchewan Polytechnic studying Computer Systems Technology and aspiring to be a full-stack developer when I graduate. I enjoy building software that solves practical problems utilizing skills I have learned both in school and in my free time. I specialize in problem solving and efficiency. I enjoy not only solving the issue at hand but also finding the most effective solution for each problem.
+        </p>
+
+        <p>
+            As technology continues to evolve, I love to explore new tools and frameworks to figure out how they work and find ways to implement them in my projects. In my career I want to develop software that will make a difference in the world, software that people use every day to make their lives easier. As I develop my career I hope to step into a leadership role where I can guide and collaborate with other like-minded individuals, contributing my ideas, to have a meaningful impact on products and people they serve.
+        </p>
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="card">
+            <h3>Technical Skills</h3>
+
+            <ul>
+                <li>Created a recipe android application using Java, Android Studio and SQLite to be able to store and easily find recipes.</li>
+
+                <li>Designed a web application called onShift using React, React-native, Typescript, and postgreSQL to track hours worked on a job.</li>
+
+                <li>Utilized Git for source control to track code changes and to support collaboration with colleagues in academic projects to develop a structured web application game hub.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Transferrable Skills</h3>
+
+            <ul>
+                <li>Collaborated with a team of 9 students on a 2-month web development project using Agile methodologies including multiple release cycles and participating in code reviews to give and receive feedback from teammates and supervisors.</li>
+
+                <li>Led a crew of 3-4 employees to ensure deadlines were met and was completed up to specifications, including client-requested changes.</li>
+
+                <li>Resolved unexpected issues including product delays, initial design flaws, and excavation problems on work sites by adjusting original plans and coordinating with the clients and project manager to come up with a solution that all parties agree on.</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <!-- OnShift -->
+
+    <div class="project-card">
+        <img src="images/onShift.jpg" alt="OnShift">
+
+        <div class="project-content">
+
+            <h3>OnShift Mobile App</h3>
+
+            <a class="project-link" target="_blank"
+                href="https://github.com/R-wight/onShift">
+                GitHub Repository
+            </a>
+
+            <button class="toggle-btn">Read More</button>
+
+            <div class="project-description">
+
+                <p>OnShift is a mobile application used to track hours worked at a job. The company I worked for did not have a formal way of tracking hours, each employee was supposed to write down the hours they worked and at the end of the pay period send the hours to the manager. I found it easy to forget to enter your hours and wanted an easier way to manage this so I created an application that lets you easily start and end a shift by just clicking a button. You can add specific job names and descriptions, and easily export your hours to send off for payroll.</p>
+
+                <p>OnShift is not fully complete, it is still a work in progress. The main functionality works but there are still features I want to implement such as user accounts so other employees could use the application as well (currently it was just for myself). I worked on this project myself as a way to learn new frameworks such as react, react-native, and expo. I learned a lot from this project because I had never created a full-stack application myself. I had to learn more of the server side and back-end technologies that I hadn’t used previously. This took a lot of research and tutorials to get my project to a functioning state. I also learned a lot about project planning, when starting this project I just jumped right into the coding and this caused me to have to back track a lot when I encountered issues. Issues like entity conflicts, I didn’t think of all the data I wanted to store until later in the project and I had to go back through my code to make changes to reflect the new entity.</p>
+
+                <p>This project gave me skills that directly relate to creating, debugging, and contributing to full-stack applications. I got to learn best-practices, project management, and various commonly used frameworks. I would like to continue to learn new frameworks and develop my project management skills because I am very interested in software architecture and having a wide range of knowledge is crucial in that field.</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Recipe -->
+
+    <div class="project-card">
+        <img src="images/Recipe_Box.png" alt="Recipe Application">
+
+        <div class="project-content">
+
+            <h3>Android Recipe Application</h3>
+
+            <a class="project-link" target="_blank"
+                href="https://github.com/R-wight/Recipe-App-Android">
+                GitHub Repository
+            </a>
+
+            <button class="toggle-btn">Read More</button>
+
+            <div class="project-description">
+
+                <p>This application was for a school project where we had to create a mobile application. I wanted to learn android studio and further my knowledge of Java. I chose to create a recipe application that stores recipes. You are able to add new recipes with pictures, select favorite recipes so they are easier to find, and delete recipes.</p>
+
+                <p>This project was completed by me in 1.5 months using Android Studio. This was my first mobile application and my first time using Android Studio so there was a learning curve. I did create a functional recipe application within the time frame I was given. I learned a lot about components, views, and context that I had not ever seen before. Learning how components and views communicated and how to deal with strange interactions I found very beneficial because it gave me a new perspective on problem solving. I would like to learn more about mobile application development in the future, I believe learning in depth about android devices will help in this aspect.</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Hub -->
+
+    <div class="project-card">
+        <img src="images/Game_Hub.png" alt="Game Hub">
+
+        <div class="project-content">
+
+            <h3>Game Hub Web Application</h3>
+
+            <button class="toggle-btn">Read More</button>
+
+            <div class="project-description">
+
+                <p>This project was a school project where a team of 9 students collaborated to create a web application that hosted multiple games. Each game was created by one of the students as well as the dashboard and leaderboard.</p>
+
+                <p>We completed this project in 1.5 months using basic web development technologies like Javascript. This project taught me a lot about teamwork and communication. This was the first time I was involved in a team of this many people tasked to create a solution. I was able to learn and experience the agile methodology of development, git technologies, and collaborating with different parts of the project to piece them together to complete the solution. There were challenges with this, planning and communication was something my team struggled with. We did not clearly communicate how certain code would work or plan on how things would look. This resulted in repeated code and inconsistent looking pages. By the end of the project we fixed these issues but it was a great learning experience because we had to go back and re-do work we had done which could have been easily avoided. I would like to continue to work with teams to create software solutions in my future.</p>
+
+                <p>In the future I know now that planning out as much as possible before diving into the coding is the best course of action. Being able to have all group members being able to merge their features without many issues helps the project move along much more smoothly. Something else that this project helped me learn is how much communication is required to keep everyone’s part consistent with each other. When we ended up merging together during our first release we realized that some peoples pages didn’t look like other pages and obviously you want consistency. This was hardly a thought at the beginning because I had my own vision but I didn’t communicate that with the rest of my group so going forward I will always remember to communicate as much as possible.</p>
+
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<footer id="contact">
+
+    <h2>Contact</h2>
+
+    <p>
+        Email:
+        <a href="mailto:rylan.wight@outlook.com">
+            rylan.wight@outlook.com
+        </a>
+    </p>
+
+    <p>
+        GitHub:
+        <a href="https://github.com/R-wight" target="_blank">
+            github.com/R-wight
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/rylan-wight-178666422/" target="_blank">
+            linkedin.com/in/rylan-wight-178666422
+        </a>
+    </p>
+
+</footer>
+
+</body>
+</html>
